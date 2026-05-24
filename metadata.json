@@ -1,0 +1,6 @@
+{
+  "name": "Indian Cricket Stadium Guide",
+  "description": "An interactive survival guide and smart assistant addressing crowd challenges, item policies, food pricing, ticketing, and parking across major Indian cricket stadiums.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
